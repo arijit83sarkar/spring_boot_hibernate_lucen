@@ -8,6 +8,7 @@ public class SpringBootHibernateLuceneApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SpringBootHibernateLuceneApplication.class, args);
+        System.out.println("Swagger URL- http://localhost:8090/swagger-ui/index.html");
 	}
 
 }

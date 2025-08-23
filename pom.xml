@@ -71,6 +71,11 @@
             <artifactId>ulid-creator</artifactId>
             <version>5.2.3</version>
         </dependency>
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>2.8.9</version>
+        </dependency>
 
         <!-- Hibernate Search with Lucene Backend -->
         <!-- https://mvnrepository.com/artifact/org.hibernate.search/hibernate-search-mapper-orm -->

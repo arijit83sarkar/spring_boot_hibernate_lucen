@@ -22,14 +22,14 @@ public class ArticleSearchService {
     }
 
     @Transactional
-    public List<Article> searchArticles(String text) {
+    public List<Article> searchArticles(String text, int page, int size) {
         SearchResult<Article> result = Search.session(entityManager)
                 .search(Article.class)
                 .where(f -> f.match()
                         .fields("title", "content", "author.name")
                         .matching(text))
                 .sort(f -> f.field("title_sort"))
-                .fetch(20);
+                .fetch(page * size, size);
 
         return result.hits();
     }
